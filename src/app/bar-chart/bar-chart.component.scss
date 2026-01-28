@@ -1,0 +1,43 @@
+.chart-wrapper {
+  width: 700px;
+  margin: 50px auto;
+  padding: 25px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+  backdrop-filter: blur(10px);
+}
+
+.chart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+
+  h2 {
+    color: #2c3e50;
+    font-weight: 700;
+  }
+
+  button {
+    padding: 10px 22px;
+    border: none;
+    border-radius: 25px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+
+    &:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25);
+    }
+  }
+}
+
+.chart-box {
+  padding: 15px;
+  border-radius: 15px;
+  background: rgba(255, 255, 255, 0.6);
+}
